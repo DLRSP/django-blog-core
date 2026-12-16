@@ -4,6 +4,12 @@ Changelog
 
 .. towncrier release notes start
 
+blog_core 0.1.10 (2026-12-16)
+=============================
+
+No significant changes.
+
+
 blog_core 0.1.9 (2026-12-03)
 ============================
 
